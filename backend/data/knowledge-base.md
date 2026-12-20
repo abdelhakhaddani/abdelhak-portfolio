@@ -17,7 +17,6 @@
 ## CONTACT INFORMATION
 
 - **Email:** abdelhak.haddani@gmail.com
-- **Phone / WhatsApp:** +1 (332) 260-4690
 - **Telegram Bot:** https://t.me/AbdelhakPortfolioBot
 - **Behance:** https://www.behance.net/abdelhakhaddani
 - **Weebly Portfolio:** https://haddani.weebly.com/
@@ -264,7 +263,6 @@ Abdelhak's portfolio includes 36+ real projects across various categories:
 
 To hire or collaborate with Abdelhak:
 - **Email:** abdelhak.haddani@gmail.com
-- **WhatsApp / Phone:** +1 (332) 260-4690
 - **Telegram Bot:** https://t.me/AbdelhakPortfolioBot
 
 ---
@@ -293,4 +291,4 @@ A: Over 10 years of professional experience in architectural drafting and 3D vis
 A: Staten Island, New York, NY 10304. He is open to relocation.
 
 **Q: How can I contact Abdelhak?**
-A: By email at abdelhak.haddani@gmail.com, by phone/WhatsApp at +1 (332) 260-4690, or through this Telegram bot.
+A: By email at abdelhak.haddani@gmail.com, or through this Telegram bot. Abdelhak does not share a phone number publicly.

@@ -39,7 +39,6 @@ const COMMANDS = {
     await tg.sendMessage(chatId,
       `📞 *Contact Abdelhak Haddani*\n\n` +
       `• *Email:* abdelhak.haddani@gmail.com\n` +
-      `• *Phone / WhatsApp:* +1 (332) 260-4690\n` +
       `• *Portfolio:* https://abdelhakhaddani.github.io/portfolio\n` +
       `• *Behance:* https://www.behance.net/abdelhakhaddani\n\n` +
       `He typically responds within 24 hours. 🙌`
